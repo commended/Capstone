@@ -1,0 +1,70 @@
+.face {
+  position: relative;
+  width: 326px;
+  height: 404px;
+  background-color: yellow;
+  border-left: 4px solid black;
+}
+
+.eye {
+  position: absolute;
+  top: 24px;
+  width: 120px;
+  height: 120px;
+  background-color: white;
+}
+
+#left-eye { left: 24px; }
+#right-eye { left: 150px; }
+
+.pupil {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 48px;
+  height: 48px;
+  background-color: black;
+}
+
+.mouth {
+  position: absolute;
+  top: 168px;
+  left: 24px;
+  width: 264px;
+  height: 192px;
+  background-color: black;
+}
+
+.tooth {
+  position: absolute;
+  top: 22px;
+  width: 24px;
+  height: 24px;
+  background-color: white;
+}
+
+.tooth:nth-child(1) { left: 12px; }
+.tooth:nth-child(2) { left: 46px; }
+.tooth:nth-child(3) { left: 80px; }
+.tooth:nth-child(4) { left: 114px; }
+.tooth:nth-child(5) { left: 148px; }
+.tooth:nth-child(6) { left: 182px; }
+.tooth:nth-child(7) { left: 214px; }
+
+.tongue {
+  position: absolute;
+  top: 104px;
+  left: 72px;
+  width: 120px;
+  height: 86px;
+  background-color: red;
+}
+
+.tongue-line {
+  position: absolute;
+  top: 0;
+  left: 56px;
+  width: 8px;
+  height: 68px;
+  background-color: black;
+}
